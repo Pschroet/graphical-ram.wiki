@@ -6,4 +6,3 @@
     * “No possibility to compute further. Is the syntax correct?” means that the current line is usually not in Ram syntax. The Ram will not switch to the next line.
     * “Error. End of program reached, but HALT is missing.” is returned when the last line of the program has been passed and there was no HALT command.
     * "Syntax not allowed: Left element of an assignment may not be a constant." means exactly that. It was detected that the element before the assignment sign (:=) was a constant, but it has to be a register (direct or indirect).
-* The registers in the upper part of the user interface are being added in a straight line, which can extend beyond the currently shown surface.
