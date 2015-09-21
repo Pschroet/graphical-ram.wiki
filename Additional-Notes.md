@@ -1,6 +1,6 @@
 * The Graphical Ram has been developed and tested with Java 1.7 on Windows and Ubuntu.
 * There are arithmetic overflows and underflows. That means, if a number becomes too small or too high to be represented as an Integer, it will change its sign.
-* Whitespaces (empty spaces and tabs) in lines are not important, newlines are. Lines of a program may not spread over lines.
+* Whitespaces (empty spaces and tabs) in lines are not important, newlines are. A single command of a program may not spread over more than one line.
 * Empty lines will be skipped.
 * The following messages can appear with an explanation:
     * “No possibility to compute further. Is the syntax correct?” means that the current line is usually not in Ram syntax. The Ram will not switch to the next line.
